@@ -1,0 +1,94 @@
+2. Library Management System
+
+1. Introduction
+1.1 Purpose of this Document: The purpose of this document is to outline the software requirements and
+functional specifications for a modern, automated Library Management System (LMS).
+1.2 Scope of this Document: This document defines the functional and non-functional requirements for book
+cataloging, circulation, member management, digital resource access, and fine processing.
+1.3 Overview: The Library Management System is an end-to-end automation software designed to simplify
+library administration, automate issue/return workflows using RFID/Barcodes, manage member subscriptions,
+and offer an Online Public Access Catalog (OPAC).
+2. General Description
+The Library Management System caters to librarians, students, faculty, and administrative staff. It automates
+physical item tracking, digital repository management, automated reminders, and fine collection while offering
+seamless search capabilities.
+3. Functional Requirements
+
+3.1 Catalog & Resource Management:
+Maintain comprehensive catalog metadata (ISBN, title, author, category, publisher, shelf location).
+Support classification standards (Dewey Decimal / Library of Congress).
+Track physical item condition and physical copy availability in real-time.
+
+3.2 Circulation & Automated Checkout:
+Facilitate book issue, return, and renewal operations via barcode/RFID scanners.
+Implement automated reservation systems for currently checked-out books.
+Calculate late fees automatically based on due dates and library fine policies.
+
+3.3 Member & Subscription Management:
+Maintain student, faculty, and guest profiles with membership tiers and loan limits.
+Provide self-service portals for members to check account status, renew books, and reserve titles.
+Send automated SMS and email notifications for due dates and holds.
+
+3.4 Reporting & Analytics:
+Generate monthly circulation statistics, popular books reports, and overdue lists.
+Track inventory loss, damaged items, and acquisition budgets.
+•
+•
+•
+
+•
+•
+•
+
+•
+•
+•
+
+•
+•
+
+4. Interface Requirements
+4.1 User Interface:
+Web-based OPAC for patrons accessible via desktop and mobile devices.
+Desktop interface optimized for rapid circulation counter operations.
+4.2 Integration Interfaces:
+Integration with barcode readers, RFID gates, and self-checkout kiosks.
+Integration with institutional ERP/Student Information Systems (SIS) and online payment gateways for fine
+clearance.
+5. Performance Requirements
+5.1 Response Time: OPAC search queries and barcode scans shall return results within 1 second.
+5.2 Scalability: Support up to 2,000 concurrent users accessing the catalog during peak library hours.
+5.3 Data Integrity: Ensure precise inventory counts and accurate record-keeping of member borrowing
+history.
+6. Design Constraints
+6.1 Hardware Limitations: Must interface with existing RFID tags, handheld scanners, and thermal receipt
+printers.
+6.2 Software Dependencies: Built on a relational database (e.g., MySQL, PostgreSQL) and accessible via
+web standards (HTML5/CSS3, Python/Django or Java).
+7. Non-Functional Attributes
+7.1 Security: Implement robust authentication, role-based access control, and end-to-end encryption
+mechanisms to protect sensitive operational and user data.
+7.2 Reliability: Ensure high availability (99.9% uptime) and fault tolerance to minimize operational downtime.
+7.3 Scalability: Design system architecture to seamlessly accommodate future functional expansions and
+increased user load.
+7.4 Portability: Support multiple client environments, operating systems, and modern web browsers for
+universal accessibility.
+7.5 Usability: Provide an intuitive, responsive user interface with clear visual navigation and minimal learning
+curve.
+7.6 Reusability: Utilize modular software design and component-based architecture to facilitate maintenance
+and future upgrades.
+7.7 Compatibility: Maintain full compatibility across common web browsers (Chrome, Firefox, Safari, Edge)
+and standard operating platforms.
+7.8 Data Integrity: Guarantee accurate, consistent, and transactional data storage and retrieval across all
+operations.
+•
+•
+
+•
+•
+
+8. Preliminary Schedule and Budget: The development of the Library Management System is
+estimated to take 4 months with a budget of $50,000, including system customization, hardware
+integration, and data migration.
+
+SOFTWARE REQUIREMENTS SPECIFICATION COLLECTION

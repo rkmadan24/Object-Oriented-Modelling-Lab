@@ -1,0 +1,170 @@
+HOTEL MANAGEMENT SYSTEM
+SOFTWARE REQUIREMENTS SPECIFICATION
+
+Purpose of this Document
+
+The primary purpose of this document is to outline the requirements and specifications for the development of a Hotel Management System. This document serves as a foundation for stakeholders, including the development team, management, and end-users, to understand the system’s objectives, scope, and functionalities. It provides a clear reference for all phases of the software development lifecycle.
+
+Scope of this Document
+
+This document encompasses the overall working and primary objectives of the Hotel Management System. The system aims to simplify and automate hotel operations, including reservations, check-ins, check-outs, billing, and customer management. The project is designed to provide value by improving operational efficiency and customer satisfaction. The estimated development cost is $50,000, and the expected completion time is six months.
+
+Overview
+
+The Hotel Management System is a comprehensive software solution designed to handle various aspects of hotel operations. It facilitates seamless communication between staff and guests, automates routine tasks, and ensures the accuracy and security of data. The system will include modules for reservations, room allocation, billing, customer feedback, and reporting.
+
+General Description
+
+General Functions
+
+The Hotel Management System will streamline hotel operations by automating key processes. Key functions include:
+
+Facilitating online and offline reservations.
+
+Managing customer check-ins and check-outs.
+
+Handling billing and invoicing.
+
+Generating reports for hotel management.
+
+User Objectives
+
+The system will cater to the following user objectives:
+
+Simplify operational tasks for hotel staff.
+
+Enhance guest experience through efficient service.
+
+Provide management with data-driven insights.
+
+User Characteristics
+
+The user community will consist of:
+
+Hotel Staff: Front desk operators, housekeeping, and management.
+
+Guests: Individuals or groups seeking accommodation.
+
+Administrators: IT personnel responsible for system maintenance.
+
+Benefits
+
+Increased efficiency in operations.
+
+Enhanced customer satisfaction.
+
+Improved data accuracy and security.
+
+Detailed reporting and analytics for better decision-making.
+
+1.2.5 Functional Requirements
+
+The functional requirements of the Hotel Management System include:
+
+Reservation Management:
+
+Accept online and offline bookings.
+
+Maintain a database of room availability.
+
+Check-In/Check-Out Management:
+
+Handle guest check-ins and check-outs seamlessly
+
+Generate digital keys and allocate rooms.
+
+Billing and Payment Processing:
+
+Calculate total charges automatically.
+
+Support multiple payment methods.
+
+Customer Management:
+
+a. Maintain guest profiles and history.
+
+Reporting:
+
+a. Generate daily, weekly, and monthly reports.
+
+1.2.6 Interface Requirements
+
+Software Interfaces
+
+The system will interface with:
+
+Online booking platforms via APIs.
+
+Payment gateways for secure transactions.
+
+Reporting tools for data visualization.
+
+User Interfaces
+
+Staff Interface: Intuitive dashboards for managing reservations, billing, and reports.
+
+Guest Interface: Mobile-friendly application or website for reservations and feedback.
+
+1.2.7 Performance Requirements
+
+The Hotel Management System must meet the following performance metrics:
+
+Handle up to 1,000 concurrent users.
+
+Process a reservation request within 2 seconds.
+
+Ensure 99.9% system uptime.
+
+Maintain an error rate below 0.1%.
+
+1.2.8. Design Constraints
+
+Hardware Constraints
+
+The system will require dedicated servers with a minimum of 16 GB RAM and 1 TB SSD.
+
+Software Constraints
+
+The system must be developed using a secure programming framework such as Java or Python.
+
+Database management will use MySQL or PostgreSQL.
+
+Regulatory Constraints
+
+Must comply with GDPR and PCI DSS for data protection and payment security.
+
+1.2.9 Non-Functional Attributes
+
+The system must exhibit the following attributes:
+
+Security: Role-based access control and data encryption.
+
+Portability: Compatibility with major operating systems.
+
+Reliability: Automatic failover mechanisms.
+
+Scalability: Capability to add new features and support more users.
+
+Data Integrity: Ensure accurate and consistent data storage.
+
+1.2.10 Preliminary Schedule and Budget
+
+Schedule
+
+The project will be executed in the following phases:
+
+Requirements Gathering: 1 month
+
+Design: 1 month
+
+Development: 3 months
+
+Testing and Deployment: 1 month
+
+Budget
+
+The estimated budget for the project is $50,000, distributed as follows: ● Development: $30,000
+
+Testing: $10,000
+
+Deployment and Maintenance: $10,000

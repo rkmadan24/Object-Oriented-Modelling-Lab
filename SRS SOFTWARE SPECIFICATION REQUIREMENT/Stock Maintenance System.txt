@@ -1,0 +1,98 @@
+3. Stock Maintenance System
+
+1. Introduction
+1.1 Purpose of this Document: The purpose of this document is to specify the software requirements for an
+automated Stock Maintenance (Inventory Control) System designed to optimize supply chain and warehouse
+inventory operations.
+1.2 Scope of this Document: This document covers product cataloging, stock movement tracking,
+automated reordering, supplier management, and reporting functionalities.
+1.3 Overview: The Stock Maintenance System manages inventory levels across multiple warehouses and
+retail outlets. It provides real-time visibility into stock availability, automates reorder workflows, and tracks
+material movements.
+2. General Description
+The Stock Maintenance System caters to store managers, warehouse personnel, procurement officers, and
+business executives. It automates stock entry, batch tracking, expiry monitoring, purchase orders, and sales
+reconciliation.
+3. Functional Requirements
+
+3.1 Inventory Tracking & Stock Movements:
+Track stock levels in real-time across multiple locations, aisles, and bins.
+Record stock-in (goods received), stock-out (sales/dispatches), and internal transfers.
+Support batch/lot numbers and serial number tracking with barcode/QR scanning.
+
+3.2 Reorder & Procurement Management:
+Automatically trigger reorder alerts when stock falls below defined minimum thresholds.
+Generate Purchase Orders (PO) and send them directly to approved suppliers.
+Track vendor delivery lead times and incoming shipments.
+
+3.3 Stock Valuation & Expiry Control:
+Calculate inventory valuation using FIFO, LIFO, or Weighted Average Cost methods.
+Monitor shelf life and send alert notifications for near-expiry products.
+Provide stock count adjustment modules for physical audits and spoilage.
+
+3.4 Reporting & Analytics:
+Generate fast-moving vs. slow-moving item reports.
+•
+•
+•
+
+•
+•
+•
+
+•
+•
+•
+
+•
+
+Provide comprehensive inventory turnover ratios and stock summary dashboards.
+
+4. Interface Requirements
+4.1 User Interface:
+Responsive web interface for administrative staff and a ruggedized mobile app interface for warehouse
+scanner devices.
+Clean grid views with filtering, sorting, and export functionality.
+4.2 Integration Interfaces:
+Integration with Point of Sale (POS) systems, e-commerce platforms, and ERP enterprise software.
+API support for external logistics and freight shipping providers.
+5. Performance Requirements
+5.1 Response Time: Inventory lookup and barcode updates shall process within 1 second.
+5.2 Scalability: Handle up to 500,000 active SKU items and 1,500 concurrent terminal operations.
+5.3 Data Integrity: Ensure absolute transactional synchronization between sales counters and centralized
+stock databases.
+6. Design Constraints
+6.1 Hardware Limitations: Compatibility with mobile Android/iOS barcode scanners, industrial label printers,
+and RFID readers.
+6.2 Software Dependencies: Backend powered by robust RDBMS (e.g., PostgreSQL) with RESTful API
+architecture.
+7. Non-Functional Attributes
+7.1 Security: Implement robust authentication, role-based access control, and end-to-end encryption
+mechanisms to protect sensitive operational and user data.
+7.2 Reliability: Ensure high availability (99.9% uptime) and fault tolerance to minimize operational downtime.
+7.3 Scalability: Design system architecture to seamlessly accommodate future functional expansions and
+increased user load.
+7.4 Portability: Support multiple client environments, operating systems, and modern web browsers for
+universal accessibility.
+7.5 Usability: Provide an intuitive, responsive user interface with clear visual navigation and minimal learning
+curve.
+7.6 Reusability: Utilize modular software design and component-based architecture to facilitate maintenance
+and future upgrades.
+7.7 Compatibility: Maintain full compatibility across common web browsers (Chrome, Firefox, Safari, Edge)
+and standard operating platforms.
+•
+
+•
+
+•
+
+•
+•
+
+7.8 Data Integrity: Guarantee accurate, consistent, and transactional data storage and retrieval across all
+operations.
+8. Preliminary Schedule and Budget: The development of the Stock Maintenance System is estimated
+to take 5 months with a budget of $75,000, covering core software engineering, barcode integration, and
+multi-location database synchronization.
+
+SOFTWARE REQUIREMENTS SPECIFICATION COLLECTION
